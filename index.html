@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Feliz Cumpleaños Amor!</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@300;500&display=swap" rel="stylesheet">
+
+    <style>
+        /* CONFIGURACIÓN GENERAL Y COLORES */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Quicksand', sans-serif;
+            /* Fondo de lirios con un filtro suave para que el texto se lea bien */
+            background: linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)), 
+                        url('https://images.unsplash.com/photo-1508610048659-a06b669e3321?q=80&w=1935&auto=format&fit=crop');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            color: #4a4a4a;
+        }
+
+        /* CABECERA (AMARILLO Y ROSADO) */
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background-color: rgba(255, 249, 200, 0.85); /* Amarillo Pastel */
+            border-bottom: 8px solid #f8bbd0; /* Rosado suave */
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4.5rem;
+            color: #d81b60; /* Rosado fuerte */
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        /* REPRODUCTOR DE MÚSICA */
+        .audio-section {
+            text-align: center;
+            background: #fce4ec;
+            padding: 15px;
+            border-bottom: 2px solid #f8bbd0;
+        }
+
+        .audio-section p {
+            margin: 5px 0;
+            font-weight: 500;
+            color: #ad1457;
+        }
+
+        /* CONTENIDO PRINCIPAL */
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .carta {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-left: 15px solid #fff176; /* Detalle Amarillo */
+            margin-bottom: 50px;
+            line-height: 1.8;
+        }
+
+        .carta h2 {
+            color: #ec407a;
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+        }
+
+        /* GALERÍA DE FOTOS */
+        .galeria-titulo {
+            text-align: center;
+            font-family: 'Dancing Script', cursive;
+            font-size: 3rem;
+            color: #d81b60;
+            margin-bottom: 30px;
+        }
+
+        .grid-fotos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .foto-item {
+            background: white;
+            padding: 10px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+        }
+
+        .foto-item:hover {
+            transform: scale(1.03) rotate(1deg);
+        }
+
+        .foto-item img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 50px;
+            background: #f8bbd0;
+            color: white;
+            font-size: 1.2rem;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="audio-section">
+    <p>Nunca dejaré de amarte</p>
+    <audio controls loop style="width: 250px;">
+        <source src="cancion.mp3.mp3"type="audio/mpeg">
+        <source src="cancion.mp3.mp3" type="audio/mpeg">
+        </audio>
+</div>
+
+    <header>
+        <h1>¡Feliz Cumpleaños!</h1>
+        <p>Eres la luz de mis días y hoy celebramos tu vida. Te amo con tadas mis fuerzas.</p>
+    </header>
+
+    <div class="container">
+        <section class="carta">
+            <h2>Mi regalo para ti...</h2>
+            <p>
+                Hola mi amor, quería hacerte algo diferente para este cumpleaños. 
+                Esta página está hecha con amor para poder guardar algunos de nuestros recuerdos. 
+                Puse algunas de mis fotos favoritas de nosotras y de ti, 
+                para recordarte siempre lo especial que eres.
+            </p>
+            <p>¡Espero que te guste tanto como a mí me gustó hacerla para ti!te mereces el mundo entero y más.</p>
+        </section>
+
+        <h2 class="galeria-titulo">Nuestros Recuerdos</h2>
+        <div class="grid-fotos">
+            <div class="foto-item"><img src="fto1.jpeg" alt="Foto 1"></div>
+            <div class="foto-item"><img src="fto2.jpeg" alt="Foto 2"></div>
+            <div class="foto-item"><img src="fto3.jpeg" alt="Foto 3"></div>
+            <div class="foto-item"><img src="fto4.jpeg" alt="Foto 4"></div>
+        </div>
+    </div>
+
+    <footer>
+        Hecho con todo mi amor. ❤️
+    </footer>
+
+</body>
+</html>
